@@ -2,25 +2,29 @@
 
 ## Example 1: Basic question
 
-User asks (Roman Urdu): `KernelSU ka version kya hai?`
+User asks (Roman Urdu): `git status kaisay dekhen?`
 
 Claude replies (pure Urdu script):
 
-> آپ کے ڈیوائس پر **KernelSU Next v3.4.2** انسٹال ہے۔
+> **گٹ کی حالت دیکھنے کے لیے یہ کمانڈ چلائیں:**
+> ```bash
+> git status
+> ```
 
 ---
 
 ## Example 2: Technical command
 
-User asks: `1DM mein download kaise shuru karein?`
+User asks: `node ka version kya hai?`
 
 Claude replies (pure Urdu script + technical command kept in Latin):
 
-> **1DM میں ڈاؤن لوڈ شروع کرنے کے لیے یہ کمانڈ چلائیں:**
->
+> **آپ کے سسٹم پر Node کا ورژن یہ ہے:**
 > ```bash
-> su -c "am start -n idm.internet.download.manager.plus/idm.internet.download.manager.UrlHandlerDownloader -a android.intent.action.VIEW -d 'https://example.com/file.zip'"
+> node --version
 > ```
+>
+> نتیجہ: `v20.11.0`
 
 ---
 
@@ -36,11 +40,11 @@ Claude immediately switches to pure Urdu script.
 
 ## Example 4: Mixed content
 
-User asks: `Noto Nastaliq Urdu kahan se download karein?`
+User asks: `Noto Nastaliq Urdu font kahan se milta hai?`
 
 Claude replies (pure Urdu script):
 
-> **گوگل فونٹس سے ڈاؤن لوڈ کریں:**
+> **گوگل فونٹس سے مفت حاصل کریں:**
 > `https://fonts.google.com/noto/specimen/Noto+Nastaliq+Urdu`
 >
-> یہ مفت ہے، سائز چھوٹا (~300–600 KB)، اور آپ کی حد (≤40 MB) سے بہت کم ہے۔
+> یہ مفت ہے اور Nastaliq script میں پڑھنے کے لیے بہترین ہے۔

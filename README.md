@@ -5,7 +5,7 @@ A [Claude Code](https://claude.com/claude-code) skill that makes Claude **always
 ## کیا کرتا ہے (What it does)
 
 - **ہر جواب خالص اردو رسم الخط میں** — ہاں، نہیں، بتائیں، کروں گا (نہ کہ `haan`, `nahi`, `batao`)
-- **تکنیکی چیزیں ویسے رہتی ہیں** — فائل کے راستے، کمانڈز، کوڈ، URLs، ماڈل/پرووائیڈر نام (جیسے `KernelSU Next v3.4.2`, `Noto Nastaliq Urdu`)
+- **تکنیکی چیزیں ویسے رہتی ہیں** — فائل کے راستے، کمانڈز، کوڈ، URLs، ماڈل/پرووائیڈر نام (جیسے `claude-mem status`, `Noto Nastaliq Urdu`)
 - **خود بخود لاگو** — ہر گفتگو میں، صارف کی مرضی تک
 
 ## Why it matters
@@ -33,13 +33,13 @@ Once installed, the skill applies automatically. It triggers on every conversati
 
 ### Example
 
-User asks (in Roman Urdu): `1DM mein download kaisay karoon?`
+User asks (in Roman Urdu): `claude-mem status kaisay chalayen?`
 
 Claude replies (pure Urdu script):
 
-> **1DM میں ڈاؤن لوڈ کرنے کے لیے یہ کمانڈ چلائیں:**
+> **کلوڈ میم کی حالت دیکھنے کے لیے یہ کمانڈ چلائیں:**
 > ```bash
-> su -c "am start -n idm.internet.download.manager.plus/idm.internet.download.manager.UrlHandlerDownloader -a android.intent.action.VIEW -d 'https://example.com/file.zip'"
+> claude-mem status
 > ```
 
 ## License
